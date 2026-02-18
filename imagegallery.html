@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header class="header">
+    <h1>Image <span>Gallery</span> 🖼️</h1>
+    <p>Filter images by category</p>
+  </header>
+
+  <div class="container">
+
+    <!-- FILTER BUTTONS -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="animals">Animals</button>
+      <button class="filter-btn" data-filter="city">City</button>
+      <button class="filter-btn" data-filter="food">Food</button>
+      <button class="filter-btn" data-filter="tech">Tech</button>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="gallery">
+
+      <!-- Nature -->
+      <div class="img-card" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600" />
+      </div>
+
+      <div class="img-card" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" />
+      </div>
+
+      <!-- Animals -->
+      <div class="img-card" data-category="animals">
+        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=600" />
+      </div>
+
+      <div class="img-card" data-category="animals">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600" />
+      </div>
+
+      <!-- City -->
+      <div class="img-card" data-category="city">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=600" />
+      </div>
+
+      <div class="img-card" data-category="city">
+        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=600" />
+      </div>
+
+      <!-- Food -->
+      <div class="img-card" data-category="food">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600" />
+      </div>
+
+      <div class="img-card" data-category="food">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600" />
+      </div>
+
+      <!-- Tech -->
+      <div class="img-card" data-category="tech">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600" />
+      </div>
+
+      <div class="img-card" data-category="tech">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" />
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" id="lightbox-img">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
